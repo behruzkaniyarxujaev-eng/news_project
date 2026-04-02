@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ news.title }}</title>
+</head>
+<body>
+
+<h1>{{ news.title }}</h1>
+
+<p><b>Category:</b> {{ news.category }}</p>
+<p><b>Published at:</b> {{ news.published_at }}</p>
+<p><b>Status:</b> {{ news.status }}</p>
+
+{% if news.image %}
+    <img src="{{ news.image.url }}" width="300">
+{% endif %}
+
+<p>{{ news.body }}</p>
+
+<br>
+<a href="/">⬅ Orqaga</a>
+
+</body>
+</html>

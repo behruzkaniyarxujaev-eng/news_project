@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News List</title>
+</head>
+<body>
+
+<h1>Yangiliklar</h1>
+
+{% for item in news %}
+    <h3>
+        <a href="{% url 'news_detail' item.slug %}">
+            {{ item.title }}
+        </a>
+    </h3>
+{% endfor %}
+
+</body>
+</html>
